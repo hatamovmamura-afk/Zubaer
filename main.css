@@ -1,0 +1,37 @@
+body {
+  background: #f3e0f7;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+
+}
+
+.box {
+  width: 300px;
+  height: 300px;
+  background: purple;
+  border-radius: 5px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 5px;
+  align-content: flex-start;
+}
+
+.box.column {
+  flex-direction: column;
+}
+
+.item {
+  width: 40px;
+  height: 40px;
+  background: orange;
+  border-radius: 3px;
+}
